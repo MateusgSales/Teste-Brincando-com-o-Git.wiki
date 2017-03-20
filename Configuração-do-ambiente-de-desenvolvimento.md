@@ -30,7 +30,7 @@ Será feito o build dos módulos e o servidor será iniciado, após isto você p
 
 [Farmácias](http://localhost:4200/farmacias)
 
-### Ambiente Back-End
+## Ambiente Back-End
 
 * Realize o download e instalação do [STS](https://spring.io/tools) (Spring Tool Suite).
 
