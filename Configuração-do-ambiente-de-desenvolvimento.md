@@ -25,6 +25,7 @@ Agora vamos seguir em frente com a configuração dos ambientes do Front/Back-en
 * Agora vamos instalar o [Angular CLI](https://github.com/angular/angular-cli), para isto digite no terminal o comando "**npm install -g @angular/cli**".
 * Após o CLI do Angular ser instalado podemos iniciar o servidor digitando o comando "**ng server start**".
 Será feito o build dos módulos e o servidor será iniciado, após isto você poderá acessar a aplicação através das URL:
+
 [Buscamed](http://localhost:4200/buscamed)
 
 [Farmácias](http://localhost:4200/farmacias)
