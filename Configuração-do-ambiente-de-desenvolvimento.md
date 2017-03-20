@@ -4,7 +4,7 @@ Nas sessões abaixo serão explicado os procedimentos para instalação dos ambi
 
 ### Instalando o GIT e Clonando o repositório
 
-* Realize o download e faça a instalação do GIT.
+* Realize o download e faça a instalação do [GIT](https://git-scm.com/).
 * Através do terminal configure o seu nome e email utilizando os comandos:
 > $ git config --global user.name "seu_nome"
 
