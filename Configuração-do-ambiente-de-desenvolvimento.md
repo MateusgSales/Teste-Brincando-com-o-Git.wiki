@@ -43,3 +43,4 @@ Será feito o build dos módulos e o servidor será iniciado, após isto você p
 inicio_app
 
 **Após isto o servidor deve estar iniciado e pronto para os testes!**
+![.](https://camo.githubusercontent.com/8c99158ebcd39114aa005a41620a98ed7ded3fe7/687474703a2f2f692e696d6775722e636f6d2f5a6650687478562e706e67)
