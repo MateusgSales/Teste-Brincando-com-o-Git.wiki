@@ -7,6 +7,7 @@ Nas sessões abaixo serão explicado os procedimentos para instalação dos ambi
 * Realize o download e faça a instalação do GIT.
 * Através do terminal configure o seu nome e email utilizando os comandos:
 > $ git config --global user.name "seu_nome"
+
 > $ git config --global user.email seu_email@exemplo.com
 * Crie uma pasta onde deseja armazenar o projeto.
 * Através do terminal navegue até a pasta criada anteriormente e digite "git init" para iniciar um repositório git.
