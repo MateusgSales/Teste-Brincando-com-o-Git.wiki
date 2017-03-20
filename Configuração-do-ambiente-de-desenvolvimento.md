@@ -15,11 +15,11 @@ Nas sessões abaixo serão explicado os procedimentos para instalação dos ambi
 > git clone https://github.com/eniltonangelim/buscamed.git
 * se o repositório foi clonado com sucesso você receberá uma mensagem como esta:
 
-Cloning into 'buscamed'...
-remote: Counting objects: 1111, done.
-remote: Compressing objects: 100% (391/391), done.
-Rremote: Total 1111 (delta 140), reused 0 (delta 0), pack-reused 714eceiving obj
-Receiving objects: 100% (1111/1111), 11.31 MiB | 471.00 KiB/s, done.
+`Cloning into 'buscamed'...`
+`remote: Counting objects: 1111, done.`
+`remote: Compressing objects: 100% (391/391), done.`
+`Rremote: Total 1111 (delta 140), reused 0 (delta 0), pack-reused 714eceiving obj`
+`Receiving objects: 100% (1111/1111), 11.31 MiB | 471.00 KiB/s, done.`
 
 Resolving deltas: 100% (474/474), done.
 
