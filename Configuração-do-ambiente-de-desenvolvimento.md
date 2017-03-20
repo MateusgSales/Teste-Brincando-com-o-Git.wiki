@@ -21,7 +21,7 @@ Nas sessões abaixo serão explicado os procedimentos para instalação dos ambi
 `Rremote: Total 1111 (delta 140), reused 0 (delta 0), pack-reused 714eceiving obj`
 `Receiving objects: 100% (1111/1111), 11.31 MiB | 471.00 KiB/s, done.`
 
-Resolving deltas: 100% (474/474), done.
+`Resolving deltas: 100% (474/474), done.`
 
 
 Agora vamos seguir em frente com a configuração dos ambientes do Front/Back-end! :nut_and_bolt:
