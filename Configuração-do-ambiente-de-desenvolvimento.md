@@ -18,9 +18,7 @@ Nas sessões abaixo serão explicado os procedimentos para instalação dos ambi
 
 Agora vamos seguir em frente com a configuração dos ambientes do Front/Back-end! :nut_and_bolt:
 
-### Ambiente Front-End.
-***
-
+# Ambiente Front-End.
 
 * Realize o download e instalação da versão LTS do [NodeJS](https://nodejs.org/en/).
 * Entre pelo terminal na pasta **front-end/buscamed** e digite "**npm install**" para instalar as dependências do projeto.
