@@ -10,7 +10,7 @@ Nas sessões abaixo serão explicado os procedimentos para instalação dos ambi
 
 > $ git config --global user.email seu_email@exemplo.com
 * Crie uma pasta onde deseja armazenar o projeto.
-* Através do terminal navegue até a pasta criada anteriormente e digite "git init" para iniciar um repositório git.
+* Através do terminal navegue até a pasta criada anteriormente e digite "**git init**" para iniciar um repositório git.
 * Agora você já pode clonar o projeto usando o seguinte comando:
 > git clone https://github.com/eniltonangelim/buscamed.git
 * se o repositório foi clonado com sucesso você receberá uma mensagem como esta:
