@@ -20,7 +20,7 @@ Agora vamos seguir em frente com a configuração dos ambientes do Front/Back-en
 
 ### Ambiente Front-End.
 
-* Realize o download e instalação da versão LTS do .
+* Realize o download e instalação da versão LTS do [NodeJS](https://nodejs.org/en/).
 * Entre pelo terminal na pasta front-end/buscamed e digite "npm install" para instalar as dependências do projeto.
 * Agora vamos instalar o Angular CLI, para isto digite no terminal o comando "npm install -g @angular/cli".
 * Após o CLI do Angular ser instalado podemos iniciar o servidor digitando o comando "ng server start".
