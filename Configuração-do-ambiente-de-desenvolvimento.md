@@ -1,8 +1,8 @@
-### Bem Vindo ao manual de configuração de ambiente Buscamed-web!
+## Bem Vindo ao manual de configuração de ambiente Buscamed-web!
 
 Nas sessões abaixo serão explicado os procedimentos para instalação dos ambientes de desenvolvimento.
 
-### Instalando o GIT e Clonando o repositório
+## Instalando o GIT e Clonando o repositório
 
 * Realize o download e faça a instalação do [GIT](https://git-scm.com/).
 * Através do terminal configure o seu nome e email utilizando os comandos:
