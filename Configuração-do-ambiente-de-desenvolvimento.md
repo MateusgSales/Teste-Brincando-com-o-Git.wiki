@@ -2,7 +2,7 @@
 
 Nas sessões abaixo serão explicado os procedimentos para instalação dos ambientes de desenvolvimento.
 
-## Instalando o GIT e Clonando o repositório
+### Instalando o GIT e Clonando o repositório
 
 Realize o download e faça a instalação do GIT.
 Através do terminal configure o seu nome e email utilizando os comandos:
