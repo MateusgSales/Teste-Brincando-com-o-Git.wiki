@@ -38,8 +38,8 @@ Será feito o build dos módulos e o servidor será iniciado, após isto você p
 
 * Crie o **banco buscamed_db** e mantenha os seguintes dados de conexão -> **user:root | password:root**.
 
-* Abra a classe **BuscamedWebApplication.java** e clique na seta de início e seleciona "**run as spring boot app**".
+* Abra a classe **BuscamedWebApplication.java** e clique na seta de inicio e selecione "**run as spring boot app**".
 
 inicio_app
 
-Após isto o servidor deve estar iniciado e pronto para os testes!
+**Após isto o servidor deve estar iniciado e pronto para os testes!**
