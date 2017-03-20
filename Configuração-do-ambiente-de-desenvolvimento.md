@@ -12,9 +12,9 @@ Nas sessões abaixo serão explicado os procedimentos para instalação dos ambi
 * Crie uma pasta onde deseja armazenar o projeto.
 * Através do terminal navegue até a pasta criada anteriormente e digite "git init" para iniciar um repositório git.
 * Agora você já pode clonar o projeto usando o seguinte comando:
-git clone https://github.com/eniltonangelim/buscamed.git
-se o reposítorio foi clonado com sucesso você receberá uma mensagem como esta:
-git_clone
+> git clone https://github.com/eniltonangelim/buscamed.git
+* se o repositório foi clonado com sucesso você receberá uma mensagem como esta:
+
 
 Agora vamos seguir em frente com a configuração dos ambientes do Front/Back-end! :nut_and_bolt:
 
